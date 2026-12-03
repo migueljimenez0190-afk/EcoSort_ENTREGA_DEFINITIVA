@@ -1,0 +1,8 @@
+{
+  "origen": "video propio, sólo demostración",
+  "cuadros": 1017,
+  "duracion_segundos": 17.390633333333334,
+  "fps_procesamiento_efectivos": 23.99926023094473,
+  "fps_inferencia_estimados": 154.89266190586255,
+  "latencia_media_ms": 6.456083765980852
+}

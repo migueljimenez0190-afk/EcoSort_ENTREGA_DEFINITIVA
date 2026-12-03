@@ -1,0 +1,118 @@
+imagen,real,predicho,confianza
+data/dataset-resized/plastic/plastic455.jpg,Plástico,Papel,0.95805
+data/dataset-resized/glass/glass265.jpg,Vidrio,Plástico,0.95616
+data/dataset-resized/plastic/plastic303.jpg,Plástico,Vidrio,0.95396
+data/dataset-resized/plastic/plastic210.jpg,Plástico,Basura mixta,0.95052
+data/dataset-resized/trash/trash78.jpg,Basura mixta,Metal,0.94258
+data/dataset-resized/metal/metal405.jpg,Metal,Vidrio,0.94221
+data/dataset-resized/glass/glass322.jpg,Vidrio,Metal,0.93748
+data/dataset-resized/plastic/plastic68.jpg,Plástico,Vidrio,0.93624
+data/dataset-resized/paper/paper310.jpg,Papel,Cartón,0.92810
+data/dataset-resized/plastic/plastic361.jpg,Plástico,Vidrio,0.92646
+data/dataset-resized/metal/metal245.jpg,Metal,Basura mixta,0.92509
+data/dataset-resized/glass/glass184.jpg,Vidrio,Metal,0.91933
+data/dataset-resized/paper/paper545.jpg,Papel,Cartón,0.90824
+data/dataset-resized/cardboard/cardboard266.jpg,Cartón,Papel,0.89888
+data/dataset-resized/paper/paper503.jpg,Papel,Basura mixta,0.88600
+data/dataset-resized/paper/paper499.jpg,Papel,Basura mixta,0.88253
+data/dataset-resized/paper/paper276.jpg,Papel,Basura mixta,0.87054
+data/dataset-resized/plastic/plastic161.jpg,Plástico,Basura mixta,0.84702
+data/dataset-resized/cardboard/cardboard331.jpg,Cartón,Papel,0.84470
+data/dataset-resized/paper/paper256.jpg,Papel,Cartón,0.84111
+data/dataset-resized/plastic/plastic183.jpg,Plástico,Basura mixta,0.83642
+data/dataset-resized/metal/metal91.jpg,Metal,Vidrio,0.82932
+data/dataset-resized/plastic/plastic443.jpg,Plástico,Vidrio,0.82917
+data/dataset-resized/cardboard/cardboard151.jpg,Cartón,Metal,0.82076
+data/dataset-resized/paper/paper160.jpg,Papel,Vidrio,0.82073
+data/dataset-resized/plastic/plastic145.jpg,Plástico,Vidrio,0.81686
+data/dataset-resized/plastic/plastic196.jpg,Plástico,Metal,0.79668
+data/dataset-resized/glass/glass264.jpg,Vidrio,Plástico,0.79645
+data/dataset-resized/cardboard/cardboard159.jpg,Cartón,Basura mixta,0.77997
+data/dataset-resized/plastic/plastic94.jpg,Plástico,Vidrio,0.77066
+data/dataset-resized/glass/glass278.jpg,Vidrio,Papel,0.76427
+data/dataset-resized/glass/glass44.jpg,Vidrio,Plástico,0.76310
+data/dataset-resized/cardboard/cardboard144.jpg,Cartón,Basura mixta,0.76129
+data/dataset-resized/plastic/plastic166.jpg,Plástico,Vidrio,0.75481
+data/dataset-resized/trash/trash136.jpg,Basura mixta,Cartón,0.74945
+data/dataset-resized/plastic/plastic3.jpg,Plástico,Papel,0.74526
+data/dataset-resized/plastic/plastic305.jpg,Plástico,Basura mixta,0.70750
+data/dataset-resized/plastic/plastic460.jpg,Plástico,Basura mixta,0.70303
+data/dataset-resized/plastic/plastic281.jpg,Plástico,Basura mixta,0.67827
+data/dataset-resized/metal/metal188.jpg,Metal,Vidrio,0.67033
+data/dataset-resized/metal/metal175.jpg,Metal,Plástico,0.66632
+data/dataset-resized/plastic/plastic312.jpg,Plástico,Basura mixta,0.66152
+data/dataset-resized/glass/glass140.jpg,Vidrio,Metal,0.65738
+data/dataset-resized/trash/trash38.jpg,Basura mixta,Plástico,0.65193
+data/dataset-resized/trash/trash99.jpg,Basura mixta,Plástico,0.64775
+data/dataset-resized/plastic/plastic380.jpg,Plástico,Basura mixta,0.63673
+data/dataset-resized/paper/paper213.jpg,Papel,Basura mixta,0.63032
+data/dataset-resized/plastic/plastic115.jpg,Plástico,Vidrio,0.61901
+data/dataset-resized/metal/metal164.jpg,Metal,Basura mixta,0.61728
+data/dataset-resized/plastic/plastic306.jpg,Plástico,Vidrio,0.60421
+data/dataset-resized/plastic/plastic141.jpg,Plástico,Basura mixta,0.59857
+data/dataset-resized/metal/metal370.jpg,Metal,Vidrio,0.59765
+data/dataset-resized/plastic/plastic452.jpg,Plástico,Basura mixta,0.59467
+data/dataset-resized/paper/paper446.jpg,Papel,Basura mixta,0.58999
+data/dataset-resized/plastic/plastic263.jpg,Plástico,Basura mixta,0.58866
+data/dataset-resized/metal/metal22.jpg,Metal,Vidrio,0.58325
+data/dataset-resized/cardboard/cardboard302.jpg,Cartón,Papel,0.57744
+data/dataset-resized/paper/paper339.jpg,Papel,Plástico,0.57642
+data/dataset-resized/paper/paper533.jpg,Papel,Vidrio,0.56764
+data/dataset-resized/metal/metal335.jpg,Metal,Plástico,0.56424
+data/dataset-resized/glass/glass57.jpg,Vidrio,Plástico,0.56219
+data/dataset-resized/metal/metal131.jpg,Metal,Vidrio,0.56147
+data/dataset-resized/plastic/plastic441.jpg,Plástico,Metal,0.56033
+data/dataset-resized/cardboard/cardboard189.jpg,Cartón,Papel,0.55883
+data/dataset-resized/metal/metal170.jpg,Metal,Basura mixta,0.55653
+data/dataset-resized/metal/metal62.jpg,Metal,Plástico,0.55160
+data/dataset-resized/plastic/plastic465.jpg,Plástico,Papel,0.55142
+data/dataset-resized/trash/trash92.jpg,Basura mixta,Cartón,0.55056
+data/dataset-resized/metal/metal316.jpg,Metal,Vidrio,0.54846
+data/dataset-resized/glass/glass55.jpg,Vidrio,Basura mixta,0.54828
+data/dataset-resized/paper/paper359.jpg,Papel,Basura mixta,0.54339
+data/dataset-resized/plastic/plastic125.jpg,Plástico,Basura mixta,0.54101
+data/dataset-resized/plastic/plastic233.jpg,Plástico,Vidrio,0.53818
+data/dataset-resized/paper/paper22.jpg,Papel,Plástico,0.53375
+data/dataset-resized/metal/metal389.jpg,Metal,Vidrio,0.52766
+data/dataset-resized/plastic/plastic413.jpg,Plástico,Vidrio,0.52458
+data/dataset-resized/plastic/plastic356.jpg,Plástico,Basura mixta,0.52389
+data/dataset-resized/glass/glass76.jpg,Vidrio,Metal,0.52210
+data/dataset-resized/paper/paper234.jpg,Papel,Basura mixta,0.52178
+data/dataset-resized/plastic/plastic451.jpg,Plástico,Vidrio,0.51546
+data/dataset-resized/paper/paper536.jpg,Papel,Basura mixta,0.51177
+data/dataset-resized/plastic/plastic54.jpg,Plástico,Vidrio,0.51119
+data/dataset-resized/paper/paper589.jpg,Papel,Plástico,0.50479
+data/dataset-resized/paper/paper468.jpg,Papel,Basura mixta,0.50156
+data/dataset-resized/glass/glass254.jpg,Vidrio,Plástico,0.49752
+data/dataset-resized/paper/paper158.jpg,Papel,Basura mixta,0.49470
+data/dataset-resized/plastic/plastic366.jpg,Plástico,Vidrio,0.48558
+data/dataset-resized/plastic/plastic83.jpg,Plástico,Basura mixta,0.47802
+data/dataset-resized/paper/paper71.jpg,Papel,Basura mixta,0.47796
+data/dataset-resized/glass/glass233.jpg,Vidrio,Papel,0.46267
+data/dataset-resized/paper/paper517.jpg,Papel,Basura mixta,0.45225
+data/dataset-resized/plastic/plastic241.jpg,Plástico,Vidrio,0.44886
+data/dataset-resized/cardboard/cardboard120.jpg,Cartón,Metal,0.44727
+data/dataset-resized/glass/glass126.jpg,Vidrio,Basura mixta,0.44673
+data/dataset-resized/metal/metal87.jpg,Metal,Papel,0.44496
+data/dataset-resized/metal/metal371.jpg,Metal,Plástico,0.43901
+data/dataset-resized/cardboard/cardboard219.jpg,Cartón,Vidrio,0.43846
+data/dataset-resized/plastic/plastic78.jpg,Plástico,Cartón,0.43661
+data/dataset-resized/glass/glass47.jpg,Vidrio,Cartón,0.43240
+data/dataset-resized/plastic/plastic37.jpg,Plástico,Basura mixta,0.43171
+data/dataset-resized/plastic/plastic429.jpg,Plástico,Basura mixta,0.42400
+data/dataset-resized/metal/metal160.jpg,Metal,Vidrio,0.42251
+data/dataset-resized/paper/paper432.jpg,Papel,Cartón,0.42122
+data/dataset-resized/glass/glass191.jpg,Vidrio,Basura mixta,0.40540
+data/dataset-resized/plastic/plastic149.jpg,Plástico,Basura mixta,0.40166
+data/dataset-resized/paper/paper294.jpg,Papel,Basura mixta,0.39928
+data/dataset-resized/metal/metal85.jpg,Metal,Vidrio,0.37972
+data/dataset-resized/glass/glass14.jpg,Vidrio,Basura mixta,0.37355
+data/dataset-resized/glass/glass122.jpg,Vidrio,Plástico,0.36822
+data/dataset-resized/cardboard/cardboard169.jpg,Cartón,Plástico,0.36255
+data/dataset-resized/glass/glass178.jpg,Vidrio,Basura mixta,0.34402
+data/dataset-resized/paper/paper102.jpg,Papel,Cartón,0.33717
+data/dataset-resized/plastic/plastic182.jpg,Plástico,Basura mixta,0.32690
+data/dataset-resized/plastic/plastic175.jpg,Plástico,Vidrio,0.32458
+data/dataset-resized/plastic/plastic114.jpg,Plástico,Basura mixta,0.32193
+data/dataset-resized/metal/metal48.jpg,Metal,Basura mixta,0.31054
+data/dataset-resized/paper/paper207.jpg,Papel,Metal,0.30678

@@ -1,0 +1,21 @@
+﻿numero,ruta,sha256,etiqueta_original,prediccion,confianza,coincide_prediccion,integridad_archivo,discrepancia_modelo_vs_dataset,etiqueta_original_verificada,requiere_revision_visual,revision_visual,observacion_visual,correccion_etiqueta
+1,data/dataset-resized/plastic/plastic305.jpg,3fb602d0fe1022300e1c63168f0f24a5c504ef3d3d026e93d8424d458c86ef9f,Plástico,Basura mixta,0.707501,False,OK,True,True,True,compatible,Envase plástico opaco,No necesaria
+2,data/dataset-resized/paper/paper422.jpg,556fcb9ed2cc20b6816d292e1deabdb67c1069a42d64eff14569d034b24bba3d,Papel,Papel,0.959844,True,OK,False,True,False,compatible,Impreso de papel,No necesaria
+3,data/dataset-resized/paper/paper503.jpg,c180ebcfa2a33dc1be03fe5e76da08a57d11cbfe2f8b90849f6450c18d8e2e87,Papel,Basura mixta,0.886002,False,OK,True,True,True,dudosa,Material traslúcido; no se distingue papel de plástico,Sin cambio; requiere inspección física
+4,data/dataset-resized/plastic/plastic253.jpg,63ac5e258be03cca86f2dd5012f4366a15c7b4dd794dba32afede551761ace5f,Plástico,Plástico,0.689381,True,OK,False,True,False,compatible,Empaque plástico,No necesaria
+5,data/dataset-resized/plastic/plastic149.jpg,443a178c7fe0793564fd8213aea0dc218c863f50fa6dd43f88e47b837f807e9a,Plástico,Basura mixta,0.401659,False,OK,True,True,True,compatible,Recipiente plástico desenfocado,No necesaria
+6,data/dataset-resized/cardboard/cardboard149.jpg,8bdd9137310a29365d06b152fc545355154bd24b457fea0398e41bd045b1ebf7,Cartón,Cartón,0.936174,True,OK,False,True,False,compatible,Caja de cartón,No necesaria
+7,data/dataset-resized/glass/glass426.jpg,4a7b06d066c3cd879e9664640df08587b987459ae55d771116a976e9be8b1d39,Vidrio,Vidrio,0.895791,True,OK,False,True,False,dudosa,Material del envase no distinguible con certeza,Sin cambio; requiere inspección física
+8,data/dataset-resized/plastic/plastic249.jpg,c21f1f0f400d606fd6b75c6b19b1333f1b889a65576afe38cf34c0f1ad40d4fd,Plástico,Plástico,0.706016,True,OK,False,True,False,compatible,Tapa plástica,No necesaria
+9,data/dataset-resized/metal/metal125.jpg,6c128e56de735b5e60ec045adac71ec25bb1b5e8b4b04f310e777cac41206120,Metal,Metal,0.882986,True,OK,False,True,False,compatible,Lata metálica,No necesaria
+10,data/dataset-resized/cardboard/cardboard257.jpg,6a9b724d039aefa9c1ff60ba61bb773cb30bbb79c230f133b0817627d07aee44,Cartón,Cartón,0.562073,True,OK,False,True,False,compatible,Cartón,No necesaria
+11,data/dataset-resized/metal/metal348.jpg,9f8b9020a7ba90096d37faa78315310e4a4caf3683b806671de45a8f66577ba2,Metal,Metal,0.49151,True,OK,False,True,False,compatible,Lata metálica,No necesaria
+12,data/dataset-resized/glass/glass140.jpg,668d2574aca8fe37648c3b6d05df8cc0c15afcff3b7e391aa3441cc1d99c8364,Vidrio,Metal,0.657382,False,OK,True,True,True,compatible,Botella de vidrio,No necesaria
+13,data/dataset-resized/paper/paper536.jpg,4809a161e34e14dfb8dc5a96f3ba7290fb382d810b31d82e81a8e3e2f64f3587,Papel,Basura mixta,0.511773,False,OK,True,True,True,compatible,Papel impreso arrugado,No necesaria
+14,data/dataset-resized/paper/paper366.jpg,ea850c4b381a54d360db35fb5ad3bb002e3dffa2db7fe516f03c65d2a77e7121,Papel,Papel,0.885186,True,OK,False,True,False,compatible,Sobres de papel,No necesaria
+15,data/dataset-resized/glass/glass87.jpg,d117e7901d180b39bb9e23bcbdc3202f77b87de6d5ef089f6e50da189a4875b6,Vidrio,Vidrio,0.894833,True,OK,False,True,False,compatible,Frasco de vidrio,No necesaria
+16,data/dataset-resized/metal/metal114.jpg,ff3491a1b204be3e76ad92bcf8158dd26e7b9b35b2e291528e651876ee5125f4,Metal,Metal,0.965416,True,OK,False,True,False,compatible,Aluminio,No necesaria
+17,data/dataset-resized/glass/glass146.jpg,203050f1489b3941b808b018c627288e73a65871120a60dc172aa2846a83f4b5,Vidrio,Vidrio,0.980136,True,OK,False,True,False,compatible,Botella de vidrio,No necesaria
+18,data/dataset-resized/plastic/plastic419.jpg,46589779c40299c82795d1ed0eb6d9f045e969eac0470a0e448e950a32db54da,Plástico,Plástico,0.952405,True,OK,False,True,False,compatible,Botella plástica,No necesaria
+19,data/dataset-resized/cardboard/cardboard315.jpg,3f35afdf48a24f5233f1e1f7a8711b108f806a00f1d012643a732a01ea004820,Cartón,Cartón,0.932376,True,OK,False,True,False,compatible,Cartón corrugado,No necesaria
+20,data/dataset-resized/paper/paper353.jpg,23db8d661b2814c349d03707bf918afe1a19f419397b0b10e6581984e9175bdc,Papel,Papel,0.98301,True,OK,False,True,False,compatible,Papel impreso,No necesaria

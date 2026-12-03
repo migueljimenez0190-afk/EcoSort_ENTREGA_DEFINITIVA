@@ -1,0 +1,64 @@
+{
+  "dataset": "RealWaste: fotografías públicas de otro dominio",
+  "imagenes": 50,
+  "clases_comparables": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic"
+  ],
+  "accuracy": 0.28,
+  "f1_macro_cinco_clases": 0.34307440925087984,
+  "matriz_seis_clases": [
+    [
+      3,
+      1,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      2,
+      3,
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      5,
+      2,
+      0,
+      0,
+      3
+    ],
+    [
+      2,
+      0,
+      1,
+      2,
+      0,
+      5
+    ],
+    [
+      1,
+      0,
+      2,
+      0,
+      5,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "advertencia": "No se equiparan clases de RealWaste que no estén presentes en TrashNet."
+}

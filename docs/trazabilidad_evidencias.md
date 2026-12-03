@@ -1,0 +1,1 @@
+La última ejecución registra 24.00 FPS efectivos en eval/demo_metricas.json; el video de defensa usa esta cifra. Se conserva íntegro el notebook original ejecutado, con sus salidas incrustadas; ambos videos también se proporcionan como MP4 independientes.
